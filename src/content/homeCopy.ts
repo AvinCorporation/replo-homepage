@@ -395,7 +395,7 @@ export const homeCopy = {
     informationTitle: "회사 정보",
     companyName: "(주)아빈코퍼레이션",
     representative: "대표자 김지민",
-    address: "경기도 구리시 갈매중앙로 190, A동 10005호",
+    address: "서울시 중랑구 면목로 437, 5층 (윤슬빌딩)",
     businessNumber: "사업자등록번호 191-88-03596",
     contact: "Contact sales@replo.kr",
     telephone: "Tel 010-8006-5444",
